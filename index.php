@@ -1,1 +1,1 @@
-<?php echo "Hello 2"; ?>
+<?php echo "test"; ?>
